@@ -17,12 +17,12 @@ Um algoritmo KNN receberia esses dados de um paciente e compararia com alguns da
 
 Poderiamos ter uma base de dados mais ou menos assim:
 
-* [Febre (°C), tosse seca, cansaço, falta de ar, perda de fala, dor no peito]
-* `dado 1`: 38.9, sim, sim, sim, sim, nao, nao -> Paciente com covid-19 
-* `dado 2`: 39.5, sim, sim, sim, sim, nao, nao -> Paciente com covid-19
-* `dado 3`: 38.5, sim, nao, sim, sim, nao, sim -> Paciente com covid-19
-* `dado 4`: 35.9, nao, sim, nao, nao, nao, nao -> Paciente não infectado
-* `dado 5`: 36.5, nao, nao, sim, nao, nao, nao -> Paciente não infectado
+*          [Febre (°C), tosse seca, cansaço, falta de ar, perda de fala, dor no peito]
+* `dado 1`: 38.9,       sim,        sim,     sim,         sim,           nao -> Paciente com covid-19 
+* `dado 2`: 39.5,       sim,        sim,     sim,         sim,           nao -> Paciente com covid-19
+* `dado 3`: 38.5,       sim,        nao,     sim,         sim,           nao -> Paciente com covid-19
+* `dado 4`: 35.9,       nao,        sim,     nao,         nao,           nao -> Paciente não infectado
+* `dado 5`: 36.5,       nao,        nao,     sim,         nao,           nao -> Paciente não infectado
 * ...
 * `dado n`: 
 
@@ -50,4 +50,4 @@ Ex: Para uma amostra qualquer (representada pela bolinha vermelha), calcula-se a
 
 Também é importante escolher um K ímpar, para evitar empates. É claro que isso só faz sentido quando há apenas duas classes possíveis para os rótulos, pois qualquer valor maior que 2 pode resultar num empate com K ímpar (suponho k = 3 e 3 classes de rótulos [roxo, amarelo e azul, por exemplo], cada rótulo pode ter um representante entre os K mais próximos e resultar catastroficamente num empate. Mas, e aí, como determinar K?
 
-Geralmente se uma uma fórmula onde k = n^(1/2), onde n é a quantidade de dados do seu dataset.
+Geralmente se uma uma fórmula onde k = n^(1/2), onde n é a quantidade de dados do seu dataset. Contudo, isso pode não funcionar bem para você. O jeito pe testar vários valores de k e ver qual deles se encaixa melhor na sua situação.
