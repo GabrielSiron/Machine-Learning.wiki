@@ -26,7 +26,7 @@ Poderiamos ter uma base de dados mais ou menos assim:
 * ...
 * `dado n`: 
 
-Nossa base de dados, ou *dataset*, deve possuir, no nosso caso, dois subconjuntos: um com os dados de pacientes infectados, e um grupo de controle. Agora, vamos entender como o programa irá calcular a distância entre dois dados.
+Nossa base de dados, ou *dataset*, deve possuir dois subconjuntos: um com os dados de pacientes infectados, e um grupo de controle. Agora, vamos entender como o programa irá calcular a distância entre dois dados.
 
 # Distância Euclidiana
 
